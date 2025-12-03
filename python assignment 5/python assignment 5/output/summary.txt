@@ -1,0 +1,4 @@
+Total Campus Consumption: 215 kWh
+Highest Consuming Building: building_a
+Peak Load Time: 2024-01-03 00:00:00
+Daily and Weekly trends generated in dashboard.png
